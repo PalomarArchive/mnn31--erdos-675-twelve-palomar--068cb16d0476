@@ -1,0 +1,89 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Erdős Problem 675: infinitely many 12-shifts of the sums of two squares"
+  description: >-
+    Erdős Problem 675 asks whether, for every n, there are shifts t at least 1 such that for every
+    a with 1 <= a <= n, a is a sum of two squares if and only if a + t is. This formalization proves
+    that there are infinitely many such t for n = 12, from the Pell family u^2 = 2W^2 + 1 with
+    x = 16u^2W^2 - 1 and t = x^2 - 1. Hence there are infinitely many n-shifts for every n <= 12.
+  authors:
+    - "Manan Gupta"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Manan Gupta"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11E25", "11D09"]
+
+sources:
+  - title: "Infinitely many 12-shifts of the sums of two squares"
+    type: original-proof
+    relationship: other
+    note: >-
+      First presented in this formalization and in google-deepmind/formal-conjectures#8267.
+      The Pell-orbit mechanism adapts the method of Choudhry and Maji (arXiv:2310.13317).
+  - title: "Erdős Problem 675"
+    authors:
+      - "T. Bloom"
+    type: web discussion
+    location: "https://www.erdosproblems.com/675"
+    relationship: background
+    note: "Statement of the problem."
+  - title: "Choudhry and Maji, arXiv:2310.13317"
+    authors:
+      - "A. Choudhry"
+      - "B. Maji"
+    type: preprint
+    id: "arXiv:2310.13317"
+    relationship: background
+    note: "Pell orbits on a conic used for specific shift patterns; the mechanism adapted here."
+
+related_formalizations:
+  - id: "https://github.com/mnn31/erdos-lean/blob/c5e9a02f6c173f3bd5f39fac490440b44b5593d7/ErdosLean/Erdos675Twelve.lean"
+    relationship: supersedes
+    note: "The same proof on Lean 4.33.1."
+
+status:
+  scope: >-
+    Formalized: the statement in Challenge.lean (n = 12). Not claimed: Problem 675 for n > 12,
+    which remains open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude Opus"]
+      framework: "Claude Code"
+      tool_setup: "Proofs and Lean formalization assisted with Claude (Anthropic): agents found the family and wrote the Lean proof; agent referees checked it."
+      cost:
+        wall_time: "about a day of agent runs"
+        spend_usd: "subscription-based"
+        hardware: "API-only, plus a local machine for Lean builds"
+      prompting_notes: "n/a"
+  spend_usd: "subscription-based"
+  notes: "Manan Gupta directed the work, checked the build and axioms, and is responsible for this submission."
+
+fidelity:
+  divergences: "None known."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "none"
+  notes: "Three agent referees checked the argument; the formal-conjectures statement was approved by a reviewer on PR #8267."
+
+alignment:
+  namespace: "Erdos675"
+  statements:
+    - source: "Erdős Problem 675, n = 12"
+      lean: "Erdos675.erdos_675.variants.sumsOfTwoSquares_infinite_twelve_shifts"
+      module: "Challenge"
+      status: "proved"
+      note: "Infinitely many 12-shifts."
+
+acknowledgements: "Built on Mathlib. The statement follows the formal-conjectures project."

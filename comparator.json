@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": ["Erdos675.erdos_675.variants.sumsOfTwoSquares_infinite_twelve_shifts"],
+  "definition_names": ["Erdos675.IsTranslation"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}
