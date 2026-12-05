@@ -7,8 +7,6 @@ squares if and only if `a + t` is. The family: `u² = 2W² + 1`, `x = 16u²W² -
 `Challenge.lean` has the statement, `Solution.lean` the proof. The statement follows
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures).
 
-Proofs and Lean formalization assisted with Claude (Anthropic).
-
 ```bash
 lake exe cache get
 lake build
