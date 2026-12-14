@@ -23,7 +23,7 @@ sources:
     type: original-proof
     relationship: other
     note: >-
-      First presented in this formalization; the statements are also proposed to formal-conjectures in google-deepmind/formal-conjectures#8267.
+      First presented by the author on 24 November 2026, together with a Lean proof, in google-deepmind/formal-conjectures#8267, which links the Lean file in mnn31/erdos-lean listed under related_formalizations. No earlier publication is known. This submission contains the same proof, ported from Lean 4.33.1 to the Lean module system.
       The Pell-orbit mechanism adapts the method of Choudhry and Maji (arXiv:2310.13317).
   - title: "Erdős Problem 675"
     authors:
@@ -44,7 +44,7 @@ sources:
 related_formalizations:
   - id: "https://github.com/mnn31/erdos-lean/blob/c5e9a02f6c173f3bd5f39fac490440b44b5593d7/ErdosLean/Erdos675Twelve.lean"
     relationship: supersedes
-    note: "The same proof on Lean 4.33.1."
+    note: "The author's earlier version of this proof (Lean 4.33.1), linked from formal-conjectures#8267 since 24 November 2026; ported here to the module system with the same argument."
 
 status:
   scope: >-
